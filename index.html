@@ -1,947 +1,208 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Abinaya B | Software Developer Portfolio</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-
-    <!-- External CSS -->
+    <title>Abinaya B | Software Developer</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
-    <!-- ================= NAVIGATION ================= -->
-
-    <header class="header">
-
-        <a href="#home" class="logo">ABINAYA<span>.</span></a>
-
-        <nav class="navbar">
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Abinaya<span>.</span></h2>
+        <div class="nav-links">
             <a href="#home">Home</a>
             <a href="#about">About</a>
-            <a href="#education">Education</a>
             <a href="#skills">Skills</a>
             <a href="#internships">Internships</a>
-            <a href="#projects">Projects</a>
             <a href="#certifications">Certifications</a>
+            <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
-        </nav>
-
-    </header>
-
-
-    <!-- ================= HOME SECTION ================= -->
-
-    <section class="hero" id="home">
-
-        <div class="hero-content">
-
-            <p class="hero-tag">WELCOME TO MY PORTFOLIO</p>
-
-            <h1>
-                Hi, I'm <span>Abinaya B</span>
-            </h1>
-
-            <h2>Aspiring Software Developer</h2>
-
-            <p class="hero-description">
-                I am a passionate Computer Science and Engineering student
-                interested in Java development, database management and
-                building meaningful software applications.
-
-                I enjoy learning new technologies, improving my programming
-                skills and transforming ideas into practical solutions.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#projects" class="btn primary-btn">
-                    Explore My Projects
-                </a>
-
-                <a href="#contact" class="btn secondary-btn">
-                    Contact Me
-                </a>
-
-            </div>
-
-            <div class="hero-socials">
-
-                <a href="https://www.linkedin.com/in/abinaya-balu-5a2384374"
-                   target="_blank">
-                    LinkedIn
-                </a>
-
-                <a href="https://github.com/abinayabalu2025-svg/RAG"
-                   target="_blank">
-                    GitHub
-                </a>
-
-            </div>
-
         </div>
+    </nav>
+</header>
 
-
-        <div class="hero-image">
-
-            <img src="images/profile.jpg.jpeg"
-                 alt="Abinaya B Profile Photo">
-
+<!-- HOME -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hello, I'm <span>Abinaya B</span></h1>
+        <h2>Aspiring Software Developer</h2>
+        <p>
+            Computer Science Engineering student passionate about
+            Java development, web technologies and building useful
+            software solutions.
+        </p>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn">Explore My Work</a>
+            <a href="#contact" class="btn btn-light">Contact Me</a>
         </div>
-
-    </section>
-
-
-    <!-- ================= ABOUT SECTION ================= -->
-
-    <section class="about section" id="about">
-
-        <div class="section-heading">
-
-            <p class="section-label">GET TO KNOW ME</p>
-
-            <h2 class="section-title">About Me</h2>
-
-            <p class="section-subtitle">
-                A little introduction about my background, interests and goals.
-            </p>
-
-        </div>
-
-
-        <div class="about-container">
-
-            <div class="about-content">
-
-                <h3>Who Am I?</h3>
-
-                <p>
-                    I am Abinaya B, a third-year Computer Science and
-                    Engineering student at Sethu Institute of Technology,
-                    Tamil Nadu, with a CGPA of 8.8.
-                </p>
-
-                <p>
-                    I have a strong interest in software development and
-                    enjoy exploring programming concepts, database
-                    technologies and web development.
-                </p>
-
-                <p>
-                    I have learned Java, SQL, DBMS, HTML, CSS, JavaScript
-                    and Spring Boot. I am continuously working to strengthen
-                    my technical knowledge and develop my problem-solving
-                    abilities.
-                </p>
-
-                <p>
-                    Through my internship experiences and academic project,
-                    I have been exploring how software technologies can be
-                    used to develop useful applications.
-                </p>
-
-                <p>
-                    My goal is to become a skilled Software Developer,
-                    contribute to innovative projects and continuously
-                    grow in the technology field.
-                </p>
-
-            </div>
-
-
-            <div class="about-details">
-
-                <div class="detail-card">
-                    <span class="detail-label">Full Name</span>
-                    <h4>Abinaya B</h4>
-                </div>
-
-                <div class="detail-card">
-                    <span class="detail-label">Department</span>
-                    <h4>Computer Science and Engineering</h4>
-                </div>
-
-                <div class="detail-card">
-                    <span class="detail-label">Current Year</span>
-                    <h4>3rd Year</h4>
-                </div>
-
-                <div class="detail-card">
-                    <span class="detail-label">CGPA</span>
-                    <h4>8.8</h4>
-                </div>
-
-                <div class="detail-card">
-                    <span class="detail-label">Location</span>
-                    <h4>Tamil Nadu, India</h4>
-                </div>
-
-                <div class="detail-card">
-                    <span class="detail-label">Career Goal</span>
-                    <h4>Software Developer</h4>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= EDUCATION SECTION ================= -->
-
-    <section class="education section" id="education">
-
-        <div class="section-heading">
-
-            <p class="section-label">MY ACADEMIC BACKGROUND</p>
-
-            <h2 class="section-title">Education</h2>
-
-            <p class="section-subtitle">
-                My educational journey and academic qualifications.
-            </p>
-
-        </div>
-
-
-        <div class="education-timeline">
-
-            <div class="education-card">
-
-                <span class="education-year">Currently Pursuing</span>
-
-                <h3>B.E. Computer Science and Engineering</h3>
-
-                <h4>Sethu Institute of Technology</h4>
-
-                <p>
-                    Currently pursuing my third year in Computer Science
-                    and Engineering.
-                </p>
-
-                <div class="education-result">
-                    CGPA: 8.8
-                </div>
-
-            </div>
-
-
-            <div class="education-card">
-
-                <span class="education-year">2023</span>
-
-                <h3>Higher Secondary Certificate (HSC)</h3>
-
-                <p>
-                    Completed higher secondary education with a
-                    percentage of 86%.
-                </p>
-
-                <div class="education-result">
-                    Percentage: 86%
-                </div>
-
-            </div>
-
-
-            <div class="education-card">
-
-                <span class="education-year">2021</span>
-
-                <h3>Secondary School Leaving Certificate (SSLC)</h3>
-
-                <p>
-                    Completed secondary school education with a
-                    percentage of 87%.
-                </p>
-
-                <div class="education-result">
-                    Percentage: 87%
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= SKILLS SECTION ================= -->
-
-    <section class="skills section" id="skills">
-
-        <div class="section-heading">
-
-            <p class="section-label">WHAT I WORK WITH</p>
-
-            <h2 class="section-title">Technical Skills</h2>
-
-            <p class="section-subtitle">
-                Technologies and concepts I have learned and continue
-                to improve.
-            </p>
-
-        </div>
-
-
-        <div class="skills-grid">
-
-            <div class="skill-card">
-
-                <div class="skill-icon">☕</div>
-
-                <h3>Java</h3>
-
-                <p>
-                    Understanding Java programming fundamentals,
-                    object-oriented programming concepts and
-                    basic application development.
-                </p>
-
-                <span class="skill-category">Programming Language</span>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">▤</div>
-
-                <h3>SQL</h3>
-
-                <p>
-                    Working with database queries, data retrieval,
-                    insertion, updating and managing relational data.
-                </p>
-
-                <span class="skill-category">Database Query Language</span>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">▦</div>
-
-                <h3>DBMS</h3>
-
-                <p>
-                    Learning database concepts, relational models,
-                    tables, keys and data management operations.
-                </p>
-
-                <span class="skill-category">Database Management</span>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">⌨</div>
-
-                <h3>HTML</h3>
-
-                <p>
-                    Creating structured web pages using HTML elements,
-                    forms, semantic tags and page layouts.
-                </p>
-
-                <span class="skill-category">Web Development</span>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">🎨</div>
-
-                <h3>CSS</h3>
-
-                <p>
-                    Designing attractive web pages using styling,
-                    layouts, responsive design and animations.
-                </p>
-
-                <span class="skill-category">Web Design</span>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">✦</div>
-
-                <h3>JavaScript</h3>
-
-                <p>
-                    Learning to create interactive web pages using
-                    JavaScript functions, events and DOM manipulation.
-                </p>
-
-                <span class="skill-category">Web Programming</span>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">⚙</div>
-
-                <h3>Spring Boot</h3>
-
-                <p>
-                    Exploring Java backend development, REST APIs,
-                    application architecture and database connectivity.
-                </p>
-
-                <span class="skill-category">Backend Development</span>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= INTERNSHIP SECTION ================= -->
-
-    <section class="internships section" id="internships">
-
-        <div class="section-heading">
-
-            <p class="section-label">MY PROFESSIONAL EXPOSURE</p>
-
-            <h2 class="section-title">Internship Experience</h2>
-
-            <p class="section-subtitle">
-                My internship experiences and the technical domains
-                I have explored.
-            </p>
-
-        </div>
-
-
-        <div class="internship-grid">
-
-
-            <!-- RETECH INTERNSHIP -->
-
-            <div class="internship-card">
-
-                <div class="internship-number">01</div>
-
-                <span class="internship-type">TECHNICAL INTERNSHIP</span>
-
-                <h3>Retech Pvt. Limited</h3>
-
-                <h4>Java Full Stack Internship</h4>
-
-                <p>
-                    This internship provided an opportunity to explore
-                    Java Full Stack development and understand the
-                    different components involved in building web
-                    applications.
-                </p>
-
-                <h5>Learning Areas</h5>
-
-                <ul>
-                    <li>Java programming concepts</li>
-                    <li>Frontend development fundamentals</li>
-                    <li>HTML, CSS and JavaScript</li>
-                    <li>SQL and database concepts</li>
-                    <li>Introduction to backend development</li>
-                    <li>Understanding full stack application structure</li>
-                </ul>
-
-                <div class="internship-tags">
-                    <span>Java</span>
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                    <span>SQL</span>
-                </div>
-
-            </div>
-
-
-            <!-- TEMPROL INTERNSHIP -->
-
-            <div class="internship-card">
-
-                <div class="internship-number">02</div>
-
-                <span class="internship-type">AI INTERNSHIP</span>
-
-                <h3>Temprol Pro</h3>
-
-                <h4>Generative AI Internship</h4>
-
-                <p>
-                    This internship provided an opportunity to explore
-                    Generative Artificial Intelligence and understand
-                    how AI technologies can be applied to different
-                    real-world use cases.
-                </p>
-
-                <h5>Learning Areas</h5>
-
-                <ul>
-                    <li>Fundamentals of Artificial Intelligence</li>
-                    <li>Introduction to Generative AI</li>
-                    <li>AI-powered content generation concepts</li>
-                    <li>Understanding practical AI applications</li>
-                    <li>Exploring emerging AI technologies</li>
-                    <li>Learning about real-world AI use cases</li>
-                </ul>
-
-                <div class="internship-tags">
-                    <span>Artificial Intelligence</span>
-                    <span>Generative AI</span>
-                    <span>AI Applications</span>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= PROJECT SECTION ================= -->
-
-    <section class="projects section" id="projects">
-
-        <div class="section-heading">
-
-            <p class="section-label">WHAT I HAVE BUILT</p>
-
-            <h2 class="section-title">My Projects</h2>
-
-            <p class="section-subtitle">
-                An overview of my academic project, its purpose,
-                features and technologies.
-            </p>
-
-        </div>
-
-
-        <div class="project-container">
-
-            <div class="project-top">
-
-                <span class="project-number">PROJECT 01</span>
-
-                <span class="project-status">Academic Project</span>
-
-            </div>
-
-            <h3>CareerBloom</h3>
-
-            <h4>Student Placement & Career Portal</h4>
-
-            <p class="project-description">
-                CareerBloom is a web-based Student Placement and Career
-                Portal designed to simplify placement-related activities
-                for students and placement administrators.
-
-                The platform aims to connect students with company
-                opportunities and help them understand their eligibility
-                for placement opportunities based on academic requirements.
-            </p>
-
-
-            <div class="project-details-grid">
-
-                <div class="project-detail">
-
-                    <h5>Project Objective</h5>
-
-                    <p>
-                        To provide a centralized platform where students
-                        can manage their profiles, explore job opportunities,
-                        check eligibility and track their applications.
-                    </p>
-
-                </div>
-
-
-                <div class="project-detail">
-
-                    <h5>Problem It Addresses</h5>
-
-                    <p>
-                        Placement information and application updates can
-                        be difficult to manage across different sources.
-                        CareerBloom aims to organize these activities
-                        through a single portal.
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <h5 class="project-feature-heading">Key Features</h5>
-
-            <div class="project-features">
-
-                <div class="feature-item">
-                    <span>01</span>
-                    <div>
-                        <h5>Student Registration & Login</h5>
-                        <p>Students can create accounts and access their profiles.</p>
-                    </div>
-                </div>
-
-                <div class="feature-item">
-                    <span>02</span>
-                    <div>
-                        <h5>Student Profile Management</h5>
-                        <p>Maintain academic details, department, CGPA and skills.</p>
-                    </div>
-                </div>
-
-                <div class="feature-item">
-                    <span>03</span>
-                    <div>
-                        <h5>Company Opportunities</h5>
-                        <p>Explore company details and available placement opportunities.</p>
-                    </div>
-                </div>
-
-                <div class="feature-item">
-                    <span>04</span>
-                    <div>
-                        <h5>Eligibility Checking</h5>
-                        <p>Check eligibility using company CGPA and department requirements.</p>
-                    </div>
-                </div>
-
-                <div class="feature-item">
-                    <span>05</span>
-                    <div>
-                        <h5>Application Tracking</h5>
-                        <p>Track application statuses such as Applied, Shortlisted, Selected and Rejected.</p>
-                    </div>
-                </div>
-
-                <div class="feature-item">
-                    <span>06</span>
-                    <div>
-                        <h5>Admin Dashboard</h5>
-                        <p>Provide placement administrators with tools to manage placement information.</p>
-                    </div>
-                </div>
-
-            </div>
-
-
-            <h5 class="project-feature-heading">Technologies Used</h5>
-
-            <div class="project-tech">
-
-                <span>Java</span>
-                <span>Spring Boot</span>
-                <span>MySQL</span>
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CERTIFICATIONS SECTION ================= -->
-
-    <section class="certifications section" id="certifications">
-
-        <div class="section-heading">
-
-            <p class="section-label">MY LEARNING JOURNEY</p>
-
-            <h2 class="section-title">Certifications</h2>
-
-            <p class="section-subtitle">
-                Courses and learning experiences that helped me
-                explore new technical domains.
-            </p>
-
-        </div>
-
-
-        <div class="certification-grid">
-
-
-            <div class="certificate-card">
-
-                <div class="certificate-icon">🏅</div>
-
-                <span class="certificate-label">NPTEL CERTIFICATION</span>
-
-                <h3>Cloud Computing</h3>
-
-                <h4>NPTEL</h4>
-
-                <p>
-                    Completed learning in Cloud Computing, exploring
-                    fundamental concepts related to cloud services,
-                    computing infrastructure and cloud-based technologies.
-                </p>
-
-                <div class="certificate-tags">
-                    <span>Cloud Computing</span>
-                    <span>Technology</span>
-                </div>
-
-                <!-- Add your certificate image here later -->
-
-            </div>
-
-
-            <div class="certificate-card">
-
-                <div class="certificate-icon">🤖</div>
-
-                <span class="certificate-label">INTERNSHIP / LEARNING</span>
-
-                <h3>Generative AI</h3>
-
-                <h4>Temprol Pro</h4>
-
-                <p>
-                    Explored Generative AI concepts and learned about
-                    the applications of artificial intelligence in
-                    content generation and modern technology solutions.
-                </p>
-
-                <div class="certificate-tags">
-                    <span>Generative AI</span>
-                    <span>Artificial Intelligence</span>
-                </div>
-
-                <!-- Add your certificate image here later -->
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= ACHIEVEMENTS SECTION ================= -->
-
-    <section class="achievements section" id="achievements">
-
-        <div class="section-heading">
-
-            <p class="section-label">MILESTONES</p>
-
-            <h2 class="section-title">Achievements</h2>
-
-            <p class="section-subtitle">
-                A recognition that represents my participation
-                and performance beyond academics.
-            </p>
-
-        </div>
-
-
-        <div class="achievement-card">
-
-            <div class="achievement-icon">🏆</div>
-
-            <span class="achievement-label">FIRST PLACE</span>
-
-            <h3>Non-Technical Events</h3>
-
-            <p>
-                Secured first place in non-technical events,
-                demonstrating participation, confidence and
-                the ability to perform in extracurricular activities.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CAREER INTERESTS ================= -->
-
-    <section class="interests section" id="interests">
-
-        <div class="section-heading">
-
-            <p class="section-label">MY PROFESSIONAL DIRECTION</p>
-
-            <h2 class="section-title">Career Interests</h2>
-
-            <p class="section-subtitle">
-                Areas I am interested in exploring and developing
-                my career in.
-            </p>
-
-        </div>
-
-
-        <div class="interests-grid">
-
-            <div class="interest-card">
-                <h3>Software Development</h3>
-                <p>
-                    Interested in designing and developing useful
-                    software applications.
-                </p>
-            </div>
-
-            <div class="interest-card">
-                <h3>Java Development</h3>
-                <p>
-                    Interested in strengthening Java programming
-                    and object-oriented development skills.
-                </p>
-            </div>
-
-            <div class="interest-card">
-                <h3>Database Management</h3>
-                <p>
-                    Interested in working with SQL, DBMS and
-                    structured data management.
-                </p>
-            </div>
-
-            <div class="interest-card">
-                <h3>Web Development</h3>
-                <p>
-                    Interested in creating responsive and
-                    interactive web applications.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CONTACT SECTION ================= -->
-
-    <section class="contact section" id="contact">
-
-        <div class="section-heading">
-
-            <p class="section-label">LET'S CONNECT</p>
-
-            <h2 class="section-title">Contact Me</h2>
-
-            <p class="section-subtitle">
-                I would be happy to connect, share ideas and
-                explore professional opportunities.
-            </p>
-
-        </div>
-
-
-        <div class="contact-container">
-
-            <div class="contact-card">
-
-                <span class="contact-icon">✉</span>
-
-                <h3>Email</h3>
-
-                <a href="mailto:abinayabalu2025@gmail.com">
-                    abinayabalu2025@gmail.com
-                </a>
-
-            </div>
-
-
-            <div class="contact-card">
-
-                <span class="contact-icon">in</span>
-
-                <h3>LinkedIn</h3>
-
-                <a href="https://www.linkedin.com/in/abinaya-balu-5a2384374"
-                   target="_blank">
-                    View LinkedIn Profile
-                </a>
-
-            </div>
-
-
-            <div class="contact-card">
-
-                <span class="contact-icon">⌘</span>
-
-                <h3>GitHub</h3>
-
-                <a href="https://github.com/abinayabalu2025-svg/RAG"
-                   target="_blank">
-                    View GitHub Profile
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <div class="contact-message">
-
-            <h3>Thank You for Visiting!</h3>
-
-            <p>
-                Thank you for taking the time to explore my portfolio.
-                I look forward to learning, growing and building
-                meaningful solutions in the world of technology.
-            </p>
-
-            <a href="mailto:abinayabalu2025@gmail.com" class="btn primary-btn">
-                Send Me an Email
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= FOOTER ================= -->
-
-    <footer class="footer">
-
-        <h3>ABINAYA B</h3>
-
-        <p>Computer Science and Engineering | Aspiring Software Developer</p>
-
-        <p class="footer-copy">
-            © 2026 Abinaya B. All Rights Reserved.
+    </div>
+
+    <div class="profile-image">
+        <img
+            src="https://raw.githubusercontent.com/abinayabalu2025-svg/image-/main/profile.jpg.jpeg"
+            alt="Abinaya B">
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <p class="subtitle">GET TO KNOW ME</p>
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-card">
+        <p>
+            I am Abinaya B, a third-year Computer Science and
+            Engineering student at Sethu Institute of Technology.
+            I am interested in software development and continuously
+            improving my technical and problem-solving skills.
+        </p>
+        <p>
+            I have experience in Java Full Stack development and
+            Generative AI through internships. I enjoy learning
+            new technologies and creating practical projects.
         </p>
 
-    </footer>
+        <div class="details-grid">
+            <p><strong>Name:</strong> Abinaya B</p>
+            <p><strong>Degree:</strong> B.E. Computer Science</p>
+            <p><strong>College:</strong> Sethu Institute of Technology</p>
+            <p><strong>Year:</strong> 3rd Year</p>
+            <p><strong>CGPA:</strong> 8.8</p>
+            <p><strong>Location:</strong> Tamil Nadu, India</p>
+            <p><strong>Email:</strong> abinayabalu2025@gmail.com</p>
+            <p><strong>Career Goal:</strong> Software Developer</p>
+        </div>
+    </div>
+</section>
 
+<!-- SKILLS -->
+<section id="skills" class="section alternate">
+    <p class="subtitle">WHAT I KNOW</p>
+    <h2 class="section-title">Technical Skills</h2>
 
-    <!-- BACK TO TOP BUTTON -->
+    <div class="card-grid">
+        <div class="info-card"><span>☕</span><h3>Java</h3><p>Core Java and programming fundamentals</p></div>
+        <div class="info-card"><span>🗄️</span><h3>SQL</h3><p>Database queries and data handling</p></div>
+        <div class="info-card"><span>📚</span><h3>DBMS</h3><p>Database concepts and management</p></div>
+        <div class="info-card"><span>🌐</span><h3>HTML</h3><p>Web page structure</p></div>
+        <div class="info-card"><span>🎨</span><h3>CSS</h3><p>Responsive web design</p></div>
+        <div class="info-card"><span>⚡</span><h3>JavaScript</h3><p>Interactive web development</p></div>
+        <div class="info-card"><span>🍃</span><h3>Spring Boot</h3><p>Java backend development</p></div>
+    </div>
+</section>
 
-    <button id="backToTop" aria-label="Back to top">↑</button>
+<!-- INTERNSHIPS -->
+<section id="internships" class="section">
+    <p class="subtitle">MY EXPERIENCE</p>
+    <h2 class="section-title">Internships</h2>
 
+    <div class="card-grid">
+        <div class="info-card experience-card">
+            <span>💻</span>
+            <h3>Retech Pvt. Limited</h3>
+            <h4>Java Full Stack Internship</h4>
+            <p>Learning and gaining practical experience in Java Full Stack development.</p>
+        </div>
 
-    <!-- External JavaScript -->
+        <div class="info-card experience-card">
+            <span>🤖</span>
+            <h3>Temprol Pro</h3>
+            <h4>Generative AI Internship</h4>
+            <p>Gained a learning experience in Generative AI concepts and applications.</p>
+        </div>
+    </div>
+</section>
 
-    <script src="script.js"></script>
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section alternate">
+    <p class="subtitle">MY LEARNING JOURNEY</p>
+    <h2 class="section-title">Certifications</h2>
 
+    <div class="card-grid">
+        <div class="info-card">
+            <span>🏆</span>
+            <h3>NPTEL</h3>
+            <p>Cloud Computing Certification</p>
+        </div>
+
+        <div class="info-card">
+            <span>🎓</span>
+            <h3>Temprol Pro</h3>
+            <p>Generative AI Certification</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <p class="subtitle">WHAT I HAVE BUILT</p>
+    <h2 class="section-title">My Project</h2>
+
+    <div class="project-card">
+        <div class="project-icon">🚀</div>
+        <h3>Student Placement & Career Portal</h3>
+        <h4>CareerBloom</h4>
+        <p>
+            A web-based placement management portal designed to
+            connect students and placement administrators.
+            It includes student profiles, company opportunities,
+            eligibility checking, job applications and application
+            status tracking.
+        </p>
+        <div class="tags">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>MySQL</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+        </div>
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="section alternate">
+    <p class="subtitle">MILESTONES</p>
+    <h2 class="section-title">Achievements</h2>
+
+    <div class="achievement-card">
+        <span>🥇</span>
+        <h3>First Place – Non-Technical Events</h3>
+        <p>Recognized for securing first place in non-technical events.</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <p class="subtitle">LET'S CONNECT</p>
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-card">
+        <p>I'm always interested in learning, connecting and exploring opportunities.</p>
+
+        <a href="mailto:abinayabalu2025@gmail.com">
+            📧 abinayabalu2025@gmail.com
+        </a>
+
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/abinaya-balu-5a2384374"
+               target="_blank">LinkedIn</a>
+
+            <a href="https://github.com/abinayabalu2025-svg/RAG"
+               target="_blank">GitHub</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Abinaya B | Designed with passion 🤎</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
